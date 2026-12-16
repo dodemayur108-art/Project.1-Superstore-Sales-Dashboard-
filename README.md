@@ -5,12 +5,7 @@ An interactive **Power BI dashboard** that analyzes Superstore sales data to unc
 ---
 
 ## 🎥 Project Demo Video
-
-> 🔗 **Video Link:** [Add your video link here](YOUR_VIDEO_LINK)
-
-<!-- Example: [![Watch the demo](screenshots/thumbnail.png)](https://youtu.be/your-video-id) -->
-
----
+https://1drv.ms/v/c/CD7B4B6F0B79CADD/IQAKvLHrdIZOSp4cdVoDgo0HAc_iIFFiRhrNYYA4XkEuX6U?e=wpqkGZ
 
 ## 📸 Screenshots
 
